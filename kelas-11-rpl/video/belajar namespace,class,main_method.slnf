@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "..\\..\\..\\source\\repos\\hello_world1\\hello_world1.slnx",
+    "projects": [
+      "hello_world\\hello_world.csproj"
+    ]
+  }
+}
